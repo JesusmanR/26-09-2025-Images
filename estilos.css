@@ -1,4 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap');
+
 
 *{
   margin: 0;
@@ -6,6 +8,7 @@
 }
 body{
   font-family: "Montserrat", sans-serif;
+  
 }
 .contenedor{
   max-width: 1200px;
@@ -20,6 +23,7 @@ body{
   border-radius: 8px;
   border: solid 0.5px #cbc3c3;
   display: inline-block;
+  
 }
 .card img{
   display: block;
@@ -37,4 +41,141 @@ body{
   font-size: 16px;
   color: #515151;
   text-align: center;
+}
+
+.punto3c1 { 
+  background-color:#cbc3c3; 
+}
+
+.punto3c2 { 
+  background: rgba(1, 2, 3, 0.8);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2em;
+  height: 60vh;
+}
+
+.punto3c3{
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 2em;
+}
+
+.punto3c4{
+  background-image: url("/galeria-ejemplo/characters/mascota-removebg-preview.png");
+  background-size: cover;
+  back
+  padding: 2em;
+}
+
+.punto3c5{
+  background: url('/galeria-ejemplo/characters/mascota-removebg-preview.png') no-repeat;
+  background-position: top right;
+}
+
+.punto3c6{
+  background: url('/galeria-ejemplo/characters/mascota-removebg-preview.png') no-repeat center center;
+  background-size: 30%;
+  background-position: top left;
+}
+
+.punto3c7{
+  background: url('/galeria-ejemplo/characters/mascota-removebg-preview.png') no-repeat center center;
+  background-size: 30%;
+  background-attachment: fixed; /* Fondo permanece fijo al hacer scroll */
+  background-position: center;
+}
+
+.punto3c8{
+  background: linear-gradient(to right, #212020, #bc0404); /* De naranja a melón */
+  color: white;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.punto3c9{
+  background: radial-gradient(circle, #0b0b0b, #ab0407); /* De violeta a rosa claro */
+  color: white;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(5,6,7,0.2);
+}
+
+.punto3c10{
+  text-transform: uppercase;         /* Convierte el texto a mayúsculas */
+  letter-spacing: 2px;              /* Espaciado entre letras */
+  text-shadow: 1px 1px 3px #888888; /* Sombra suave para profundidad */
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.punto3c11 p{
+  font-family: 'Roboto Slab', serif;
+}
+
+.punto3c12{
+  font: italic bold 1.5rem 'Roboto Slab', serif;
+  background-color: #f0f0f0;
+  color: #da1212;
+  padding: 2em;
+  border-radius: 10px;
+  text-align: center;
+}
+.punto3c13{
+  font-size: 3rem;         /* Tamaño base (16px si html = 16px) */
+  line-height: 2rem;     /* Altura de línea proporcional */
+  margin-bottom: 1.25rem;  /* Espaciado entre párrafos */
+  letter-spacing: 0.05rem; /* Espaciado entre letras */
+}
+
+.puntoc14{
+  font-size: 1rem;           /* Base para calcular em */
+  background-color: #fefefe;
+  padding: 2em 1.5em;        /* 2em arriba/abajo, 1.5em izquierda/derecha */
+  margin: 2em auto;          /* 2em de margen vertical, centrado horizontal */
+  border-radius: 1em;
+  box-shadow: 0 0 0.5em rgba(0,0,0,0.1);
+  max-width: 30em;
+  color: #333;
+  text-align: center;
+}
+
+.punto3c15{
+  font-size: 3rem;
+  margin: 2em auto;
+  padding: 1.5em 2em;
+  border-radius: 1em;
+  background-color: #4b0de8;
+  box-shadow: 0 0 0.5em rgba(20, 158, 78, 0.1);
+  max-width: 30em;
+  text-align: center;
+  color: #b52727;
+}
+
+.punto3c16{
+  width: 90vw;           /* 90% del ancho de la ventana */
+  height: 80vh;          /* 80% de la altura de la ventana */
+  margin: auto;
+  background-color: #eaeaea;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1rem;
+  box-shadow: 0 0 1rem rgba(0,0,0,0.1);
+}
+
+.punto3c17{
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 3em;
+  box-shadow: 0 0 0.5em rgba(232, 10, 10, 0.1);
+}
+
+.punto3c18{
+  object-fit:cover;
 }
